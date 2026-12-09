@@ -72,6 +72,18 @@ body {
   min-height: 100%;
 }
 
+/* Keep vertical page scroll working when dragging on images */
+img,
+video {
+  touch-action: pan-y;
+}
+
+/* Horizontal galleries: allow both axes so vertical scroll isn't trapped */
+.gallery-scroll-x {
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+}
+
 ::selection {
   background: color-mix(in srgb, var(--sand) 45%, transparent);
   color: var(--ink);

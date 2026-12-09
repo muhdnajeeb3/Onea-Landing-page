@@ -16,8 +16,13 @@ export function SmoothScroll({ children }: { children: React.ReactNode }) {
       wheelMultiplier: 0.9,
       touchMultiplier: 1.4,
       syncTouch: false,
+      allowNestedScroll: true,
       anchors: true,
       autoRaf: false,
+      // Let vertical page scroll win when the gesture isn't clearly horizontal
+      prevent: (node) =>
+        node instanceof HTMLElement &&
+        node.hasAttribute("data-lenis-prevent"),
     });
 
     lenis.on("scroll", ScrollTrigger.update);

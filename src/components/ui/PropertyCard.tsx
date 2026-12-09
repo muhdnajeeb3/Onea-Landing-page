@@ -15,12 +15,13 @@ export function PropertyCard({ listing }: PropertyCardProps) {
 
   return (
     <article className="flex h-full flex-col overflow-hidden border border-line bg-white text-ink shadow-[0_18px_50px_rgba(11,22,32,0.08)]">
-      <div className="group relative aspect-[5/4] overflow-hidden">
+      <div className="group relative aspect-[5/4] overflow-hidden [touch-action:pan-y]">
         <Image
           src={image}
           alt={listing.name}
           fill
-          className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+          draggable={false}
+          className="pointer-events-none object-cover transition-transform duration-700 group-hover:scale-[1.03]"
           sizes="(max-width: 768px) 88vw, 33vw"
         />
       </div>

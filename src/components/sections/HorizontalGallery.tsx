@@ -76,10 +76,8 @@ export function HorizontalGallery() {
 
       {/* Mobile: native horizontal swipe */}
       <div
-        data-lenis-prevent
-        data-lenis-prevent-touch
-        className="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-[clamp(1.25rem,4.5vw,3.5rem)] pb-8 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x md:hidden [&::-webkit-scrollbar]:hidden"
-        style={{ WebkitOverflowScrolling: "touch" }}
+        data-lenis-prevent-horizontal
+        className="gallery-scroll-x flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-[clamp(1.25rem,4.5vw,3.5rem)] pb-8 [-ms-overflow-style:none] [scrollbar-width:none] md:hidden [&::-webkit-scrollbar]:hidden"
       >
         {galleryProjects.map((project) => (
           <GalleryCard
@@ -120,7 +118,8 @@ function GalleryCard({
         src={project.image}
         alt={project.title}
         fill
-        className="object-cover"
+        draggable={false}
+        className="pointer-events-none object-cover"
         sizes="(max-width: 768px) 78vw, 42vw"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-ink/45 via-transparent to-transparent" />
