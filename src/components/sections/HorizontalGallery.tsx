@@ -67,9 +67,9 @@ export function HorizontalGallery() {
       ref={rootRef}
       className="relative border-y border-line bg-cream md:overflow-hidden"
     >
-      <div className="section-pad relative z-10 pt-10 md:absolute md:top-14 md:left-0 md:pt-0">
+      <div className="section-pad bg-cream pt-8 pb-5 md:pt-10 md:pb-6">
         <p className="eyebrow">Collection</p>
-        <h2 className="display mt-3 text-3xl text-ink md:text-5xl">
+        <h2 className="display mt-2 text-2xl leading-snug text-ink md:text-4xl lg:text-5xl">
           Scroll the horizon
         </h2>
       </div>
@@ -78,14 +78,14 @@ export function HorizontalGallery() {
       <div
         data-lenis-prevent
         data-lenis-prevent-touch
-        className="flex snap-x snap-mandatory gap-4 overflow-x-auto overscroll-x-contain px-[clamp(1.25rem,4vw,4.5rem)] pt-8 pb-12 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x md:hidden [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory gap-3 overflow-x-auto overscroll-x-contain px-[clamp(1.25rem,4.5vw,3.5rem)] pb-8 [-ms-overflow-style:none] [scrollbar-width:none] touch-pan-x md:hidden [&::-webkit-scrollbar]:hidden"
         style={{ WebkitOverflowScrolling: "touch" }}
       >
         {galleryProjects.map((project) => (
           <GalleryCard
             key={project.id}
             project={project}
-            className="h-[58vh] w-[78vw] shrink-0 snap-center"
+            className="h-[48vh] w-[78vw] shrink-0 snap-center"
           />
         ))}
       </div>
@@ -93,13 +93,13 @@ export function HorizontalGallery() {
       {/* Desktop: GSAP scrub track */}
       <div
         ref={trackRef}
-        className="hidden h-[100svh] w-max items-end gap-8 px-[clamp(1.25rem,4vw,4.5rem)] pt-36 pb-20 md:flex"
+        className="hidden w-max items-end gap-6 px-[clamp(1.25rem,4.5vw,3.5rem)] pb-12 md:flex"
       >
         {galleryProjects.map((project) => (
           <GalleryCard
             key={project.id}
             project={project}
-            className="h-[64vh] w-[42vw] shrink-0 lg:w-[30vw]"
+            className="h-[58vh] w-[42vw] shrink-0 lg:w-[30vw]"
           />
         ))}
       </div>

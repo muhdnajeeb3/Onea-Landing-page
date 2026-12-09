@@ -77,9 +77,9 @@ export function ParallaxFrames() {
   return (
     <section
       ref={rootRef}
-      className="relative overflow-hidden border-y border-line bg-cream py-28 md:py-36"
+      className="relative overflow-x-clip border-y border-line bg-cream py-12 md:py-16"
     >
-      <div className="section-pad mb-16 md:mb-24">
+      <div className="section-pad mb-10 md:mb-14">
         <p className="eyebrow">Architecture</p>
         <h2
           data-parallax-heading

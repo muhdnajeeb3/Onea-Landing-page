@@ -48,7 +48,7 @@ export function Faq() {
     <section
       id="faq"
       ref={rootRef}
-      className="border-y border-line bg-cream py-24 md:py-32"
+      className="border-y border-line bg-cream py-12 md:py-16"
     >
       <div className="section-pad mx-auto grid max-w-6xl gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-20">
         <div className="lg:sticky lg:top-28 lg:self-start">

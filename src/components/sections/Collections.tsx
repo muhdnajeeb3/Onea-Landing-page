@@ -11,7 +11,7 @@ export function Collections() {
   return (
     <section
       id="residences"
-      className="border-b border-line bg-cream-deep py-24 text-ink md:py-32"
+      className="border-b border-line bg-cream-deep py-12 text-ink md:py-16"
     >
       <div className="section-pad">
         <Reveal>

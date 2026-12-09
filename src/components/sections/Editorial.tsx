@@ -77,9 +77,9 @@ export function Editorial() {
     <section
       id="editorial"
       ref={rootRef}
-      className="border-y border-line bg-cream py-28 md:py-36"
+      className="border-y border-line bg-cream py-12 md:py-16"
     >
-      <div className="section-pad space-y-28 md:space-y-36">
+      <div className="section-pad space-y-16 md:space-y-24">
         {editorialBlocks.map((block) => (
           <article
             key={block.id}

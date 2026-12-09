@@ -3,13 +3,6 @@
 import { useEffect, useRef } from "react";
 import { getGsap, prefersReducedMotion } from "@/lib/gsap";
 
-const lines = [
-  "A vision beyond property,",
-  "beyond place — where",
-  "craftsmanship elevates",
-  "everyday living.",
-];
-
 export function IntroReveal() {
   const rootRef = useRef<HTMLElement>(null);
 
@@ -21,41 +14,23 @@ export function IntroReveal() {
     const reduce = prefersReducedMotion();
 
     const ctx = gsap.context(() => {
-      const items = gsap.utils.toArray<HTMLElement>("[data-intro-line]");
-
       if (reduce) {
-        gsap.set(items, { y: 0, opacity: 1 });
+        gsap.set("[data-intro-reveal]", { opacity: 1, y: 0 });
         return;
       }
 
       gsap.fromTo(
-        items,
-        { y: "110%", opacity: 0 },
-        {
-          y: "0%",
-          opacity: 1,
-          duration: 1.15,
-          stagger: 0.12,
-          ease: "power3.out",
-          scrollTrigger: {
-            trigger: root,
-            start: "top 70%",
-            toggleActions: "play none none reverse",
-          },
-        },
-      );
-
-      gsap.fromTo(
-        "[data-intro-sub]",
-        { opacity: 0, y: 24 },
+        "[data-intro-reveal]",
+        { opacity: 0, y: 28 },
         {
           opacity: 1,
           y: 0,
-          duration: 1,
-          ease: "power2.out",
+          duration: 0.95,
+          stagger: 0.1,
+          ease: "power3.out",
           scrollTrigger: {
             trigger: root,
-            start: "top 55%",
+            start: "top 75%",
           },
         },
       );
@@ -68,30 +43,30 @@ export function IntroReveal() {
     <section
       id="intro"
       ref={rootRef}
-      className="relative flex min-h-[100svh] items-center overflow-hidden bg-cream py-28 md:py-36"
+      className="relative bg-cream py-12 md:py-20"
     >
       <div
         className="pointer-events-none absolute inset-0"
         aria-hidden
         style={{
           background:
-            "radial-gradient(ellipse at 12% 20%, rgba(184,149,106,0.16) 0%, transparent 48%), radial-gradient(ellipse at 88% 80%, rgba(42,90,110,0.08) 0%, transparent 42%)",
+            "radial-gradient(ellipse at 12% 20%, rgba(184,149,106,0.14) 0%, transparent 48%), radial-gradient(ellipse at 88% 80%, rgba(42,90,110,0.07) 0%, transparent 42%)",
         }}
       />
       <div className="section-pad relative z-10 w-full">
-        <p className="eyebrow mb-10">The Onea perspective</p>
-        <h2 className="display max-w-5xl text-[clamp(2.8rem,7.5vw,6.5rem)] text-ink">
-          {lines.map((line) => (
-            <span key={line} className="clip-reveal block">
-              <span data-intro-line className="block opacity-0">
-                {line}
-              </span>
-            </span>
-          ))}
+        <p data-intro-reveal className="eyebrow mb-4 opacity-0">
+          The Onea perspective
+        </p>
+        <h2
+          data-intro-reveal
+          className="display max-w-4xl text-[clamp(2rem,5.8vw,4.75rem)] text-ink opacity-0"
+        >
+          A vision beyond property, beyond place — where craftsmanship elevates
+          everyday living.
         </h2>
         <p
-          data-intro-sub
-          className="mt-12 max-w-xl text-base leading-relaxed text-mist opacity-0 md:text-lg"
+          data-intro-reveal
+          className="mt-5 max-w-xl text-base leading-relaxed text-mist opacity-0 md:mt-6 md:text-lg"
         >
           Imagining the extraordinary and composing it into residences that feel
           inevitable — serene, exacting, and unmistakably Dubai.

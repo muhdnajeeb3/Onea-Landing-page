@@ -192,7 +192,7 @@ export function CinematicHero() {
         </p>
         <h1
           data-hero-fade
-          className="display max-w-4xl text-[clamp(3.4rem,9vw,7.5rem)] text-cream opacity-0"
+          className="display max-w-4xl text-[clamp(2.75rem,8vw,6.5rem)] text-cream opacity-0"
         >
           The art of elevated living.
         </h1>

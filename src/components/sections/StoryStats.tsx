@@ -50,7 +50,7 @@ export function StoryStats() {
     <section
       id="story-stats"
       ref={rootRef}
-      className="border-y border-line bg-cream-elevated py-24 md:py-32"
+      className="border-y border-line bg-cream-elevated py-12 md:py-16"
     >
       <div className="section-pad mx-auto max-w-5xl text-center">
         <p data-story-reveal className="eyebrow opacity-0">
@@ -73,7 +73,7 @@ export function StoryStats() {
 
         <div
           data-story-reveal
-          className="mt-16 grid grid-cols-1 divide-y divide-line border-t border-line opacity-0 md:mt-20 md:grid-cols-3 md:divide-x md:divide-y-0"
+          className="mt-10 grid grid-cols-1 divide-y divide-line border-t border-line opacity-0 md:mt-14 md:grid-cols-3 md:divide-x md:divide-y-0"
         >
           {storyStats.map((stat) => (
             <div

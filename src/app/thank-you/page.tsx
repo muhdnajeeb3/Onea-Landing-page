@@ -13,7 +13,7 @@ export default function ThankYouPage() {
     <>
       <Header />
       <main className="flex min-h-[100svh] items-center justify-center bg-cream">
-        <div className="section-pad w-full max-w-2xl py-28 text-center md:py-36">
+        <div className="section-pad w-full max-w-2xl py-20 text-center md:py-28">
           <p className="eyebrow">Success</p>
           <h1 className="display mt-5 text-5xl text-ink md:text-7xl">
             Thank you.

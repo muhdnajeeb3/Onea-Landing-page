@@ -9,7 +9,7 @@ export function Register() {
   return (
     <section
       id="register"
-      className="relative flex min-h-[70svh] flex-col justify-center overflow-hidden md:min-h-[80svh]"
+      className="relative flex min-h-[60svh] flex-col justify-center overflow-hidden md:min-h-[70svh]"
     >
       <div className="absolute inset-0">
         <Image
@@ -24,7 +24,7 @@ export function Register() {
         <div className="absolute inset-0 bg-[#2a2218]/[0.1] mix-blend-multiply" />
       </div>
 
-      <div className="section-pad relative max-w-2xl py-20 md:py-28">
+      <div className="section-pad relative max-w-2xl py-16 md:py-20">
         <Reveal>
           <p className="eyebrow">Speak with Onea</p>
           <h2 className="display mt-4 max-w-xl text-4xl text-white md:text-6xl lg:text-7xl">
