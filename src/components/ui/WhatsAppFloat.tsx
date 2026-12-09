@@ -9,7 +9,7 @@ export function WhatsAppFloat() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
-      className="whatsapp-float fixed right-5 bottom-5 z-[60] flex h-14 w-14 items-center justify-center bg-[#3d3b37] text-[#f6f2ea] shadow-[0_8px_24px_rgba(28,27,25,0.2)] transition-colors duration-300 hover:scale-105 hover:bg-[#1c1b19] md:right-7 md:bottom-7"
+      className="whatsapp-float fixed right-5 bottom-[5.75rem] z-[60] flex h-14 w-14 items-center justify-center bg-[#3d3b37] text-[#f6f2ea] shadow-[0_8px_24px_rgba(28,27,25,0.2)] transition-colors duration-300 hover:scale-105 hover:bg-[#1c1b19] md:right-7 md:bottom-7"
     >
       <svg
         viewBox="0 0 24 24"

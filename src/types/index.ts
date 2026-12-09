@@ -15,7 +15,10 @@ export type Listing = {
   index: string;
   name: string;
   developer: string;
+  /** Display fallback / SEO string */
   priceFrom: string;
+  /** Base amount in AED for currency conversion */
+  priceFromAed: number;
   bedrooms: string;
   location: string;
   handover: string;

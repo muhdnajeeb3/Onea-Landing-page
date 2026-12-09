@@ -9,7 +9,7 @@ export function CallbackModal() {
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-[70] flex items-end justify-center sm:items-center sm:p-6">
+    <div className="fixed inset-0 z-[70] flex items-center justify-center p-4 sm:p-6">
       <button
         type="button"
         aria-label="Close dialog"
@@ -21,9 +21,9 @@ export function CallbackModal() {
         role="dialog"
         aria-modal="true"
         aria-label="Request a callback"
-        className="relative z-10 max-h-[92svh] w-full overflow-y-auto bg-cream-elevated shadow-[0_24px_80px_rgba(28,27,25,0.35)] sm:max-w-lg"
+        className="relative z-10 max-h-[min(88svh,40rem)] w-full max-w-lg overflow-y-auto bg-cream-elevated shadow-[0_24px_80px_rgba(28,27,25,0.35)]"
       >
-        <div className="flex items-center justify-end border-b border-line px-6 py-4 md:px-8">
+        <div className="flex items-center justify-end border-b border-line px-5 py-4 sm:px-8">
           <button
             type="button"
             onClick={closeCallback}
@@ -35,7 +35,7 @@ export function CallbackModal() {
 
         <CallbackForm
           onSuccess={closeCallback}
-          className="px-6 py-7 md:px-8 md:py-8"
+          className="px-5 py-6 sm:px-8 sm:py-8"
         />
       </div>
     </div>
